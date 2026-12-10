@@ -1,0 +1,22 @@
+
+# Environment variables and secrets
+.env
+*.env
+backend/.env
+
+# TiDB SSL certificate
+backend/ca.pem
+*.pem
+
+# Python
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Build files
+.DS_Store
