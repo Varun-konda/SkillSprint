@@ -24,7 +24,11 @@ import json
 
 app = Flask(__name__)
 
-CORS(app)
+CORS(app, resources={
+    r"/api/*": {
+        "origins": "https://varun-konda.github.io"
+    }
+})
 
 app.config["JWT_SECRET_KEY"] = os.getenv(
     "JWT_SECRET_KEY",
@@ -1148,4 +1152,4 @@ def delete_question(question_id):
 # --------------------------------------------------
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
